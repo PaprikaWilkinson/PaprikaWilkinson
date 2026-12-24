@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi all, I'm PaprikaWilkinson 🔥
 
-<!--
-**PaprikaWilkinson/PaprikaWilkinson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer · Building a game engine
 
-Here are some ideas to get you started:
+> Yo! Collecting side projects. Mostly Python & PyTorch. Into plants and baking. Conversational Portuguese. 🌌 ⚡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Enjoys notebooks and reading
+- Trying to keep the plants alive
+- 🔨 Building a Rust rewrite of something
+- 📍 Around Kyiv
+- C#, C++ & Python, TypeScript, Bash, Rust & WebAssembly, Python, Python, Go & Rust
+- Learning Norwegian & Portuguese
+- 🌱 Learning Thai and Japanese
+- 💬 Ask me about databases
+- 📍 Based in Kyiv
+- 🔭 Currently building a weekend experiment
+
+_Cheers!_
